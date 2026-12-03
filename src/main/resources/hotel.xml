@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<hotel id="H001">
+    <nom>Hotel Royal Sfax</nom>
+    <adresse>Sfax, Tunisie</adresse>
+    <telephone>74200100</telephone>
+
+    <chambres>
+        <chambre id="CH01">
+            <numero>101</numero>
+            <type>Simple</type>
+            <prix>120</prix>
+            <statut>Disponible</statut>
+        </chambre>
+
+        <chambre id="CH02">
+            <numero>102</numero>
+            <type>Double</type>
+            <prix>180</prix>
+            <statut>Occupee</statut>
+        </chambre>
+    </chambres>
+
+    <clients>
+        <client id="CL01">
+            <nom>Souissi</nom>
+            <prenom>Walid</prenom>
+            <email>walid@gmail.com</email>
+        </client>
+
+        <client id="CL02">
+            <nom>Trabelsi</nom>
+            <prenom>Sara</prenom>
+            <email>sara@gmail.com</email>
+        </client>
+    </clients>
+
+    <reservations>
+        <reservation id="R001">
+            <clientId>CL01</clientId>
+            <chambreId>CH01</chambreId>
+            <dateDebut>2026-11-01</dateDebut>
+            <dateFin>2026-11-04</dateFin>
+            <statut>Confirmee</statut>
+        </reservation>
+
+        <reservation id="R002">
+            <clientId>CL02</clientId>
+            <chambreId>CH02</chambreId>
+            <dateDebut>2026-11-05</dateDebut>
+            <dateFin>2026-11-08</dateFin>
+            <statut>En attente</statut>
+        </reservation>
+    </reservations>
+</hotel>
